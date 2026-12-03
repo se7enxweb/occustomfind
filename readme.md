@@ -367,3 +367,5 @@ php extension/occustomfind/bin/php/truncate.php -sbackend
 ### Classi Dummy
 In occustomfind.ini ci sono due repository di esempio che indicizzano 10 contentuti per tipo.
 Per provarli occorre abilitarli
+
+**Official status:** Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
